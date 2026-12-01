@@ -1,26 +1,26 @@
-# Advent of Code 2025
+# Advent of Code 2026
 
 Here are my solutions. Enjoy!\
 They aren't the most efficient or best performant, but they work in their own way.
 
 ## Info
 
-Language: `bash`\
-IDE: `vim`
+Language: `C`\
+IDE: `CLion`
 
 ## Overview
 
-| Day | Part 1 | Part 2 |     | Day | Part 1 | Part 2 |
-|-----|--------|--------|-----|-----|--------|--------|
-| 1   |        |        |     | 13  |        |        |
-| 2   |        |        |     | 14  |        |        |
-| 3   |        |        |     | 15  |        |        |
-| 4   |        |        |     | 16  |        |        |
-| 5   |        |        |     | 17  |        |        |
-| 6   |        |        |     | 18  |        |        |
-| 7   |        |        |     | 19  |        |        |
-| 8   |        |        |     | 20  |        |        |
-| 9   |        |        |     | 21  |        |        |
-| 10  |        |        |     | 22  |        |        |
-| 11  |        |        |     | 23  |        |        |
-| 12  |        |        |     | 24  |        |        |
+| Day | Part 1 | Part 2 |
+|-----|--------|--------|
+| 1   | ★     | ★     |
+| 2   |        |        | 
+| 3   |        |        |  
+| 4   |        |        | 
+| 5   |        |        | 
+| 6   |        |        | 
+| 7   |        |        |
+| 8   |        |        | 
+| 9   |        |        |
+| 10  |        |        |   
+| 11  |        |        | 
+| 12  |        |        | 
